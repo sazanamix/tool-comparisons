@@ -15,3 +15,5 @@
 | 2026 MLB 順位推移 | `mlb-2026-standings/` | https://sazanamix.github.io/github-pages/mlb-2026-standings/ | 2026-07-18 |
 | 日本のソフトウェアテスト書籍 年代・傾向マップ | `test-book-trends/` | https://sazanamix.github.io/github-pages/test-book-trends/ | 2026-07-27 |
 | 日本のゲームメーカー規模マップ | `game-maker-scale-map/` | https://sazanamix.github.io/github-pages/game-maker-scale-map/ | 2026-07-27 |
+| 日本の4大バイクメーカーを数値で見比べる | `bike-comparison/` | https://sazanamix.github.io/github-pages/bike-comparison/ | 2026-07-28 |
+| 『異世界のんびり農家』人物名鑑 (全1046話キャラクター資料) | `nonbiri-nouka-characters/` | https://sazanamix.github.io/github-pages/nonbiri-nouka-characters/ | 2026-07-28 |
